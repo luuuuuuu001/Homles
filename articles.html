@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文章分享 - Jade Holmes</title>
+    <meta name="description" content="Jade Holmes的文章分享 - 学习心得、生活感悟和心理学思考">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Jade Holmes</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">首页</a>
+                <a href="music.html" class="nav-link">音乐</a>
+                <a href="photography.html" class="nav-link">摄影</a>
+                <a href="articles.html" class="nav-link active">文章</a>
+                <a href="resume.html" class="nav-link">简历</a>
+                <a href="contact.html" class="nav-link">联系</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 页面头部 -->
+    <section class="page-header articles-header">
+        <div class="container">
+            <h1 class="page-title">文章分享</h1>
+            <p class="page-subtitle">记录学习心得、生活感悟与成长思考</p>
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="搜索文章..." class="search-input">
+                <button class="search-btn" onclick="searchArticles()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 文章分类 -->
+    <section class="articles-categories">
+        <div class="container">
+            <div class="category-filters">
+                <button class="category-btn active" data-category="all">全部文章</button>
+                <button class="category-btn" data-category="study">学习心得</button>
+                <button class="category-btn" data-category="life">生活感悟</button>
+                <button class="category-btn" data-category="psychology">心理学思考</button>
+                <button class="category-btn" data-category="music">音乐随笔</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 文章列表 -->
+    <section class="articles-list">
+        <div class="container">
+            <div class="articles-grid" id="articles-grid">
+                <!-- 学习心得类文章 -->
+                <article class="article-card" data-category="study">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=400&h=250&fit=crop" alt="跨境电商学习心得" loading="lazy">
+                        <div class="article-category">学习心得</div>
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">跨境电商专业学习的收获与思考</h3>
+                        <p class="article-excerpt">作为跨境电商专业的大二学生，我想分享一下这一年多来的学习心得。从最初对电商的懵懂理解，到现在对国际贸易、市场营销有了更深的认识...</p>
+                        <div class="article-meta">
+                            <span class="article-date">2024年3月15日</span>
+                            <span class="article-read-time">5分钟阅读</span>
+                        </div>
+                        <div class="article-tags">
+                            <span class="tag">跨境电商</span>
+                            <span class="tag">学习心得</span>
+                            <span class="tag">专业成长</span>
+                        </div>
+                        <a href="#" class="read-more-btn">阅读全文 →</a>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="study">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400&h=250&fit=crop" alt="英语学习方法" loading="lazy">
+                        <div class="article-category">学习心得</div>
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">我的英语学习方法分享</h3>
+                        <p class="article-excerpt">作为跨境电商专业的学生，英语能力至关重要。在这里分享一些我在英语学习过程中总结的有效方法，希望能帮助到有需要的同学...</p>
+                        <div class="article-meta">
+                            <span class="article-date">2024年2月28日</span>
+                            <span class="article-read-time">7分钟阅读</span>
+                        </div>
+                        <div class="article-tags">
+                            <span class="tag">英语学习</span>
+                            <span class="tag">学习方法</span>
+                            <span class="tag">经验分享</span>
+                        </div>
+                        <a href="#" class="read-more-btn">阅读全文 →</a>
+                    </div>
+                </article>
+
+                <!-- 生活感悟类文章 -->
+                <article class="article-card" data-category="life">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=250&fit=crop" alt="大学生活感悟" loading="lazy">
+                        <div class="article-category">生活感悟</div>
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">大二这一年：成长与迷茫并存</h3>
+                        <p class="article-excerpt">大二是一个特殊的阶段，既不像大一那样充满新鲜感，也不像大三大四那样目标明确。在这个阶段，我经历了很多成长，也有过迷茫...</p>
+                        <div class="article-meta">
+                            <span class="article-date">2024年3月8日</span>
+                            <span class="article-read-time">6分钟阅读</span>
+                        </div>
+                        <div class="article-tags">
+                            <span class="tag">大学生活</span>
+                            <span class="tag">成长感悟</span>
+                            <span class="tag">青春记录</span>
+                        </div>
+                        <a href="#" class="read-more-btn">阅读全文 →</a>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="life">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400&h=250&fit=crop" alt="旅行感悟" loading="lazy">
+                        <div class="article-category">生活感悟</div>
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">那些旅行教会我的事</h3>
+                        <p class="article-excerpt">每一次旅行都是一次心灵的洗礼。从熟悉的城市到陌生的远方，我在路上遇见了不同的风景，也遇见了不同的自己...</p>
+                        <div class="article-meta">
+                            <span class="article-date">2024年2月14日</span>
+                            <span class="article-read-time">8分钟阅读</span>
+                        </div>
+                        <div class="article-tags">
+                            <span class="tag">旅行</span>
+                            <span class="tag">人生感悟</span>
+                            <span class="tag">成长记录</span>
+                        </div>
+                        <a href="#" class="read-more-btn">阅读全文 →</a>
+                    </div>
+                </article>
+
+                <!-- 心理学思考类文章 -->
+                <article class="article-card" data-category="psychology">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&h=250&fit=crop" alt="心理学思考" loading="lazy">
+                        <div class="article-category">心理学思考</div>
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">从心理学角度看大学生的社交焦虑</h3>
+                        <p class="article-excerpt">作为一个对心理学感兴趣的大学生，我观察到身边很多同学都存在不同程度的社交焦虑。这篇文章想从心理学的角度来分析这个现象...</p>
+                        <div class="article-meta">
+                            <span class="article-date">2024年3月1日</span>
+                            <span class="article-read-time">10分钟阅读</span>
+                        </div>
+                        <div class="article-tags">
+                            <span class="tag">心理学</span>
+                            <span class="tag">社交焦虑</span>
+                            <span class="tag">大学生心理</span>
+                        </div>
+                        <a href="#" class="read-more-btn">阅读全文 →</a>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="psychology">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=250&fit=crop" alt="情绪管理" loading="lazy">
+                        <div class="article-category">心理学思考</div>
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">学会与情绪和解：我的情绪管理心得</h3>
+                        <p class="article-excerpt">情绪管理是每个人都需要学习的重要技能。通过学习心理学知识和自我观察，我逐渐学会了如何更好地理解和管理自己的情绪...</p>
+                        <div class="article-meta">
+                            <span class="article-date">2024年2月20日</span>
+                            <span class="article-read-time">9分钟阅读</span>
+                        </div>
+                        <div class="article-tags">
+                            <span class="tag">情绪管理</span>
+                            <span class="tag">心理健康</span>
+                            <span class="tag">自我成长</span>
+                        </div>
+                        <a href="#" class="read-more-btn">阅读全文 →</a>
+                    </div>
+                </article>
+
+                <!-- 音乐随笔类文章 -->
+                <article class="article-card" data-category="music">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&h=250&fit=crop" alt="二胡学习感悟" loading="lazy">
+                        <div class="article-category">音乐随笔</div>
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">六年二胡路：从兴趣到热爱的蜕变</h3>
+                        <p class="article-excerpt">回顾六年的二胡学习历程，从最初的好奇到现在的热爱，这条路上有过挫折，有过突破，更多的是对音乐的深深眷恋...</p>
+                        <div class="article-meta">
+                            <span class="article-date">2024年3月10日</span>
+                            <span class="article-read-time">12分钟阅读</span>
+                        </div>
+                        <div class="article-tags">
+                            <span class="tag">二胡</span>
+                            <span class="tag">音乐学习</span>
+                            <span class="tag">成长历程</span>
+                        </div>
+                        <a href="#" class="read-more-btn">阅读全文 →</a>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="music">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?w=400&h=250&fit=crop" alt="传统音乐思考" loading="lazy">
+                        <div class="article-category">音乐随笔</div>
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">传统音乐在现代社会的价值与传承</h3>
+                        <p class="article-excerpt">作为一个年轻的二胡学习者，我常常思考传统音乐在现代社会中的地位和价值。如何让更多年轻人了解和喜爱传统音乐？</p>
+                        <div class="article-meta">
+                            <span class="article-date">2024年2月5日</span>
+                            <span class="article-read-time">11分钟阅读</span>
+                        </div>
+                        <div class="article-tags">
+                            <span class="tag">传统音乐</span>
+                            <span class="tag">文化传承</span>
+                            <span class="tag">音乐思考</span>
+                        </div>
+                        <a href="#" class="read-more-btn">阅读全文 →</a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- 加载更多按钮 -->
+            <div class="load-more-section">
+                <button class="btn btn-secondary" id="load-more-btn">加载更多文章</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 写作理念 -->
+    <section class="writing-philosophy">
+        <div class="container">
+            <div class="philosophy-content">
+                <h2>我的写作理念</h2>
+                <p>写作对我来说不仅仅是记录，更是思考和成长的过程。每一篇文章都承载着我在某个时刻的思考和感悟。</p>
+                <p>我希望通过文字分享我的学习心得、生活感悟和对世界的思考，也希望能够与读者产生共鸣，一起在文字中成长。</p>
+                <div class="writing-stats">
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <p>已发布文章</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>1000+</h3>
+                        <p>总阅读量</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>4</h3>
+                        <p>文章分类</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Jade Holmes</h3>
+                    <p>跨境电商专业学生 | 野生音乐人</p>
+                </div>
+                <div class="footer-links">
+                    <a href="mailto:jade.holmes@example.com">联系我</a>
+                    <a href="resume.html">简历</a>
+                    <a href="contact.html">更多</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Jade Holmes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/articles.js"></script>
+</body>
+</html>

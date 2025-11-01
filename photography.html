@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>摄影作品 - Jade Holmes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Jade Holmes</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">首页</a>
+                <a href="music.html" class="nav-link">音乐</a>
+                <a href="photography.html" class="nav-link active">摄影</a>
+                <a href="articles.html" class="nav-link">文章</a>
+                <a href="resume.html" class="nav-link">简历</a>
+                <a href="contact.html" class="nav-link">联系</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">摄影作品</h1>
+            <p class="page-subtitle">用镜头记录生活中的美好瞬间</p>
+        </div>
+    </section>
+
+    <section class="photography-gallery">
+        <div class="container">
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="landscape">风景</button>
+                <button class="filter-btn" data-filter="portrait">人像</button>
+                <button class="filter-btn" data-filter="street">街拍</button>
+                <button class="filter-btn" data-filter="travel">旅行</button>
+            </div>
+            
+            <div class="photo-grid">
+                <!-- 风景摄影 -->
+                <div class="photo-item" data-category="landscape">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop" alt="风景摄影作品1" loading="lazy">
+                    <div class="photo-overlay">
+                        <h3>山间晨雾</h3>
+                        <p>清晨的山间，雾气缭绕</p>
+                        <button class="view-btn" onclick="openLightbox(this)">查看大图</button>
+                    </div>
+                </div>
+                <div class="photo-item" data-category="landscape">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=300&fit=crop" alt="森林小径" loading="lazy">
+                    <div class="photo-overlay">
+                        <h3>森林小径</h3>
+                        <p>阳光透过树叶的斑驳光影</p>
+                        <button class="view-btn" onclick="openLightbox(this)">查看大图</button>
+                    </div>
+                </div>
+                <div class="photo-item" data-category="landscape">
+                    <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400&h=300&fit=crop" alt="湖光山色" loading="lazy">
+                    <div class="photo-overlay">
+                        <h3>湖光山色</h3>
+                        <p>宁静的湖面倒映着远山</p>
+                        <button class="view-btn" onclick="openLightbox(this)">查看大图</button>
+                    </div>
+                </div>
+
+                <!-- 人像摄影 -->
+                <div class="photo-item" data-category="portrait">
+                    <img src="https://images.unsplash.com/photo-1494790108755-2616c96f40e3?w=400&h=300&fit=crop" alt="人像摄影作品1" loading="lazy">
+                    <div class="photo-overlay">
+                        <h3>青春记忆</h3>
+                        <p>记录同学们的美好时光</p>
+                        <button class="view-btn" onclick="openLightbox(this)">查看大图</button>
+                    </div>
+                </div>
+                <div class="photo-item" data-category="portrait">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop" alt="校园时光" loading="lazy">
+                    <div class="photo-overlay">
+                        <h3>校园时光</h3>
+                        <p>大学生活的美好瞬间</p>
+                        <button class="view-btn" onclick="openLightbox(this)">查看大图</button>
+                    </div>
+                </div>
+
+                <!-- 街拍作品 -->
+                <div class="photo-item" data-category="street">
+                    <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=400&h=300&fit=crop" alt="街拍作品1" loading="lazy">
+                    <div class="photo-overlay">
+                        <h3>城市节奏</h3>
+                        <p>繁忙都市中的生活片段</p>
+                        <button class="view-btn" onclick="openLightbox(this)">查看大图</button>
+                    </div>
+                </div>
+                <div class="photo-item" data-category="street">
+                    <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=400&h=300&fit=crop" alt="都市夜景" loading="lazy">
+                    <div class="photo-overlay">
+                        <h3>都市夜景</h3>
+                        <p>霓虹灯下的城市风情</p>
+                        <button class="view-btn" onclick="openLightbox(this)">查看大图</button>
+                    </div>
+                </div>
+
+                <!-- 旅行摄影 -->
+                <div class="photo-item" data-category="travel">
+                    <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=400&h=300&fit=crop" alt="旅行摄影1" loading="lazy">
+                    <div class="photo-overlay">
+                        <h3>远方的故事</h3>
+                        <p>旅途中遇见的美景</p>
+                        <button class="view-btn" onclick="openLightbox(this)">查看大图</button>
+                    </div>
+                </div>
+                <div class="photo-item" data-category="travel">
+                    <img src="https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?w=400&h=300&fit=crop" alt="海边日落" loading="lazy">
+                    <div class="photo-overlay">
+                        <h3>海边日落</h3>
+                        <p>金色夕阳洒向大海</p>
+                        <button class="view-btn" onclick="openLightbox(this)">查看大图</button>
+                    </div>
+                </div>
+                <div class="photo-item" data-category="travel">
+                    <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=400&h=300&fit=crop" alt="古镇风情" loading="lazy">
+                    <div class="photo-overlay">
+                        <h3>古镇风情</h3>
+                        <p>江南水乡的诗意生活</p>
+                        <button class="view-btn" onclick="openLightbox(this)">查看大图</button>
+                    </div>
+                </div>
+
+                <!-- 更多风景作品 -->
+                <div class="photo-item" data-category="landscape">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop" alt="雪山倒影" loading="lazy">
+                    <div class="photo-overlay">
+                        <h3>雪山倒影</h3>
+                        <p>纯净的雪山在湖中的倒影</p>
+                        <button class="view-btn" onclick="openLightbox(this)">查看大图</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Jade Holmes</h3>
+                    <p>跨境电商专业学生 | 野生音乐人</p>
+                </div>
+                <div class="footer-links">
+                    <a href="mailto:jade.holmes@example.com">联系我</a>
+                    <a href="resume.html">简历</a>
+                    <a href="contact.html">更多</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Jade Holmes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 图片查看器 -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close">&times;</span>
+            <img id="lightbox-img" src="" alt="">
+            <div class="lightbox-info">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-description"></p>
+            </div>
+            <button class="lightbox-prev" onclick="changeLightboxImage(-1)">&#10094;</button>
+            <button class="lightbox-next" onclick="changeLightboxImage(1)">&#10095;</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>
